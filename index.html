@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Sharaf Ismail Ismail — Computers and Information Technology Student</title>
+<meta name="description" content="Portfolio of Mohamed Sharaf Ismail Ismail, first-year Computers and Information Technology student at Innovation University, Faculty of Computers and Information Technology. Certificates in computer hardware basics and a cybersecurity workshop, a team project shown at the University Project Exhibition, and the Programming I course project.">
+<meta name="author" content="Mohamed Sharaf Ismail Ismail">
+<meta property="og:title" content="Mohamed Sharaf Ismail Ismail — Computers and Information Technology Student">
+<meta property="og:description" content="First-year Computers and Information Technology student at Innovation University. Computer Hardware Basics certificate, cybersecurity workshop attendance, and two team projects from the University Project Exhibition.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080b0f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='25' font-weight='bold' fill='%2352d8c6' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><span class="dot"></span> Mohamed Sharaf</a>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Computers and Information Technology Student &middot; Innovation University</p>
+      <h1>Mohamed Sharaf<br>Ismail Ismail</h1>
+      <p class="lead">
+        First year at the Faculty of Computers and Information Technology. I finished the Cisco
+        Computer Hardware Basics course and took part in the cybersecurity workshop run by the IEEE
+        student branch at the faculty.
+      </p>
+      <div class="chips">
+        <span class="chip">Innovation University</span>
+        <span class="chip">Faculty of Computers and Information Technology</span>
+        <span class="chip">First year &middot; ID 26030003</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:mohamedsharf707@gmail.com">Email me</a>
+        <a class="btn" href="#projects">See the projects</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile" class="section">
+    <div class="wrap grid-2">
+      <div>
+        <h2>Profile</h2>
+        <p>
+          I study Computers and Information Technology at Innovation University. The work I have been
+          part of so far comes from the faculty: a silicone training hand that tells a nursing student
+          whether the needle went into the marked spot, and a C++ console program that builds a small
+          model of how a person decides.
+        </p>
+        <p>
+          Both projects below were made by the same five-person team from the faculty. I was on that
+          team; the code and the hardware were led by the team's developer, Eng. Mohamed Hamdy
+          Mohamed Ahmed.
+        </p>
+      </div>
+      <div class="card edu">
+        <h3>Education</h3>
+        <p class="edu-school">Innovation University</p>
+        <p class="muted">Faculty of Computers and Information Technology &middot; Cairo, Egypt</p>
+        <ul class="plain">
+          <li><span>Programme</span> Computers and Information Technology</li>
+          <li><span>Stage</span> First year</li>
+          <li><span>Student ID</span> 26030003</li>
+          <li><span>Coursework</span> Programming I (C++), Computer Hardware Basics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="section-lead">Two team projects from the same five-person group at the faculty. VeinSense was shown at the University Project Exhibition; DIGITAL GHOST was the Programming I course project.</p>
+
+      <article class="project">
+        <div class="project-media photo">
+          <img src="assets/veinsense.png" alt="The VeinSense prototype: a silicone training hand with a marked square on the forearm, a needle inserted into the square, and an Arduino board on a breadboard with a green LED lit.">
+        </div>
+        <div class="project-body">
+          <p class="tag">University Project Exhibition &middot; Arduino</p>
+          <h3>VeinSense</h3>
+          <p class="sub">A smart training hand for injection practice</p>
+          <ul>
+            <li>A silicone training hand with a sensor inside and a marked square on the arm. A needle in the right spot lights a green LED at once; anywhere else, a red LED and a buzzer answer.</li>
+            <li>The sketch reads three injection sites with named pins and the Arduino's built-in pull-up resistors, and keeps a count of the right and wrong attempts.</li>
+            <li>Written for an Arduino Uno, with an Arduino Nano working the same way, and the wiring documented pin by pin in the repository.</li>
+            <li>Presented with an 11-slide deck and a 45-second video of the deck in motion, both in the repository.</li>
+          </ul>
+          <p class="credit">Team of five &middot; developer: ENG Mohamed Hamdy Mohamed Ahmed (26030054)</p>
+          <a class="btn small" href="https://github.com/alqahmory15-code/VEINSENSE" target="_blank" rel="noopener">Repository: VEINSENSE</a>
+        </div>
+      </article>
+
+      <article class="project flip">
+        <div class="project-media console">
+          <img src="assets/digital-ghost.png" alt="The DIGITAL GHOST console window: a dark terminal showing the program banner, the ASCII ghost, the seven-item main menu, and the first situation with the ghost's prediction and confidence.">
+        </div>
+        <div class="project-body">
+          <p class="tag">Programming I &middot; C++ console</p>
+          <h3>DIGITAL GHOST</h3>
+          <p class="sub">A C++ program that predicts what you would choose</p>
+          <ul>
+            <li>You answer 10 everyday situations with three options each; every option is scored on risk, speed, solo, planning and logic.</li>
+            <li>The program keeps one weight per quality and learns them from your answers with a small softmax regression that runs on your own machine.</li>
+            <li>It then predicts your choice in 8 new situations, shows its confidence, and updates the model after every answer.</li>
+            <li>A dashboard reports the match rate, the patterns it found and the weights it learned. No internet, no cloud, no AI library.</li>
+          </ul>
+          <p class="credit">Team of five &middot; developer: ENG Mohamed Hamdy Mohamed Ahmed (26030054)</p>
+          <a class="btn small" href="https://github.com/alqahmory15-code/DIGITAL-GHOST" target="_blank" rel="noopener">Repository: DIGITAL-GHOST</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="certificates" class="section">
+    <div class="wrap">
+      <h2>Certificates</h2>
+      <p class="section-lead">One course completed and one workshop attended, both at the faculty. Click a certificate to open the full scan.</p>
+
+      <div class="certs">
+        <figure class="cert">
+          <a class="cert-frame" href="assets/cisco-hardware-basics.jpg" target="_blank" rel="noopener">
+            <img src="assets/cisco-hardware-basics.jpg" alt="Cisco Networking Academy certificate for Computer Hardware Basics, awarded to Mohamed Sharaf Ismail Ismail Sharaf, offered by Innovation University, completed 05 December 2026.">
+          </a>
+          <figcaption>
+            <p class="tag">Cisco Networking Academy</p>
+            <h3>Computer Hardware Basics</h3>
+            <p class="muted">Offered by Innovation University through the Cisco Networking Academy program.</p>
+            <ul class="plain">
+              <li><span>Completed</span> 05 December 2026</li>
+              <li><span>Instructor</span> Ahmed Salama</li>
+              <li><span>Awarded to</span> Mohamed Sharaf Ismail Ismail Sharaf</li>
+            </ul>
+          </figcaption>
+        </figure>
+
+        <figure class="cert">
+          <a class="cert-frame" href="assets/cybersecurity-workshop.jpg" target="_blank" rel="noopener">
+            <img src="assets/cybersecurity-workshop.jpg" alt="Certificate of attendance for the Cybersecurity Workshop, presented to Mohamed Sharaf by the IEEE Innovation University Student Branch with SIT and the Cyberrinno Club, signed by the Dean Prof. Dr. Lamiaa Elrefaei.">
+          </a>
+          <figcaption>
+            <p class="tag">IEEE Innovation University Student Branch</p>
+            <h3>Cybersecurity Workshop</h3>
+            <p class="muted">Certificate of attendance for the workshop run with SIT and the Cyberrinno Club at the Faculty of Computers and Information Technology.</p>
+            <ul class="plain">
+              <li><span>Signed by</span> Prof. Dr. Lamiaa Elrefaei, Dean</li>
+              <li><span>Presented to</span> Mohamed Sharaf</li>
+            </ul>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="contact">
+        <a class="contact-item" href="mailto:mohamedsharf707@gmail.com">
+          <span class="k">Email</span><span class="v">mohamedsharf707@gmail.com</span>
+        </a>
+        <a class="contact-item" href="tel:+201030981716">
+          <span class="k">Phone</span><span class="v">+20 103 098 1716</span>
+        </a>
+        <div class="contact-item static">
+          <span class="k">University</span><span class="v">Innovation University, Faculty of Computers and Information Technology &middot; ID 26030003</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <p>Mohamed Sharaf Ismail Ismail &middot; Faculty of Computers and Information Technology, Innovation University</p>
+    <p class="muted small">Static page, no build step.</p>
+  </div>
+</footer>
+
+</body>
+</html>
